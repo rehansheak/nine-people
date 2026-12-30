@@ -2,6 +2,8 @@
 
 Many chemotherapy doses are set by how much skin a patient has. Nobody measures it. It is worked out from height and weight, often with a formula published in 1916 by Eugene and Delafield Du Bois.
 
+![Nine figures wrapped in paper tape, drawn to height, with their names, ages and sizes](screenshot.jpg)
+
 That formula was built from nine people. This page introduces all nine, and lets you take any of them out and rerun the 1916 method on whoever is left.
 
 Open `docs/index.html` in a browser. There is nothing to install.
